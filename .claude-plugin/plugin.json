@@ -1,0 +1,12 @@
+{
+  "name": "stubby",
+  "version": "1.0.0",
+  "description": "Review your golf rounds, compare scoring trends, and save scorecards to your Stubby account.",
+  "author": {
+    "name": "Stubby Golf LLC",
+    "url": "https://stubbygolf.com"
+  },
+  "homepage": "https://stubbygolf.com/pro",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://stubbygolf.com/privacy"
+}

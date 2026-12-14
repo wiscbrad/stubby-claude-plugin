@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stubby-golf": {
+      "type": "http",
+      "url": "https://mcp.stubbygolf.com/mcp"
+    }
+  }
+}
